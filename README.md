@@ -18,10 +18,11 @@ These are currently available ways into the ecology, not a complete or mandatory
 - **Epistemic reference:** [OE documentation and ingress definitions](definitions/documentation-and-ingress.md).
 - **Investigation:** [entry and first reconstruction](investigations/01-entry-and-first-reconstruction.md).
 - **Further investigative movement:** [context-segmented execution and the harness-agnostic agent proposition](investigations/02-context-segmented-execution-and-agent-proposition.md).
+- **Cross-OE comparison:** [documentation, ingress and re-entry homologies](investigations/03-cross-OE-homology-documentation-ingress.md).
 - **Initial project provenance:** [initial translation-project intent](traces/initial-project-intent.md).
 - **OE-establishment trace:** [structural recursion during OE establishment](traces/structural-recursion.md).
 
-The current-position record supports continuation from the active traversal. The definitions record is an independent epistemic entry point. The investigation and trace records provide provenance and developmental access.
+The current-position record supports continuation from the active traversal. The definitions record is an independent epistemic entry point. The investigations and traces provide provenance and developmental access.
 
 ## Governing distinctions
 
@@ -37,6 +38,10 @@ These criteria are not interchangeable. Completeness is not required to trigger 
 - Working branch: [translation/english-reconstruction](https://github.com/incus-skills/android-mainline-port/tree/translation/english-reconstruction)
 
 The repository records are evidence of the work, but no single document is assumed to capture the entire procedure or its development. Retrospective records are identified as such. Conversation-derived provenance and repository evidence must not be silently conflated.
+
+## Related methodological observation surface
+
+[meta-observations](https://github.com/incus-skills/meta-observations) collects and collates MFHIS-related observations and cross-terrain methodological findings. Its records are comparative inputs, not subordinate definitions of this OE. Candidate homologies should be examined against this OE's own target, observer positions, evidence and preservation conditions.
 
 ## Current status
 
